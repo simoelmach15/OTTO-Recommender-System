@@ -1,0 +1,21 @@
+# Données de la compétition (interdit de les redistribuer, et trop volumineuses)
+data/
+*.jsonl
+*.parquet
+submission*.csv
+
+# Sorties locales
+work/
+results_summary.json
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / éditeurs
+.DS_Store
+.idea/
+.vscode/

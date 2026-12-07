@@ -1,0 +1,7 @@
+numpy>=1.24
+pandas>=2.0
+pyarrow>=14.0
+matplotlib>=3.7
+orjson>=3.9        # optionnel : accélère la conversion du jsonl
+lightgbm>=4.0      # optionnel : seulement pour la partie 9 (re-classement)
+jupyter            # pour ouvrir le notebook en local
