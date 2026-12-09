@@ -107,6 +107,7 @@ rapportées approchent 0,60. Ce projet reste donc en dessous, avec une méthode 
 ```
 otto-recommender-system/
 ├── README.md
+├── OTTO Graphical Abstract.png
 ├── LICENSE
 ├── requirements.txt
 ├── notebooks/
